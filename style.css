@@ -1,10 +1,41 @@
+
 body 
 {
-  background-color: rgb(117, 74, 85);
+  background-color: rgb(125, 66, 81);
 }
 
- navbar-expand-lg bg-body-tertiary
-{
- color: rgb(246, 201, 212);
 
+
+
+
+ nav div
+{
+ background-color: rgb(246, 201, 212);
+
+}
+
+.btn
+{
+background-color: rgb(255, 251, 240);  
+}
+
+.card-body
+{
+ background-color: rgb(246, 201, 212);  
+ 
+}
+
+.con
+{
+display: flex-end;
+justify-content: center;
+
+background-color: rgb(255, 251, 240);
+}
+
+.con2
+{
+display: flex-end;
+justify-content: center;
+background-color: rgb(255, 251, 240);
 }
