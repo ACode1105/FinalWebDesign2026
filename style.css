@@ -4,9 +4,10 @@ body
   background-color: rgb(125, 66, 81);
 }
 
-
-
-
+.card-body
+{
+  color:  rgb(17, 5, 5);
+}
 
  nav div
 {
